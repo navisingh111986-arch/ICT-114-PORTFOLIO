@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact [Your Name], IT student at Canberra College of Higher Education, Sydney, Australia.">
+    <title>Contact | [Dipesh-989107] - Get In Touch</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">Portfolio<span>.</span></a>
+        <ul class="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="resources.html">Resources</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+    <div class="breadcrumbs">
+        <a href="index.html">Home</a> <span>/</span> Contact
+    </div>
+
+    <section class="section" style="padding-top: 120px;">
+        <h2 class="section-title">Get In Touch</h2>
+        <p style="text-align: center; max-width: 700px; margin: 0 auto 3rem; color: #666;">Have a question, project idea, or just want to say hello? I'd love to hear from you! Fill out the form below or reach out through my social channels.</p>
+
+        <div class="contact-container">
+            <!-- Contact Information -->
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h4>Location</h4>
+                        <p>Sydney, NSW, Australia</p>
+                        <p style="font-size: 0.9rem; color: #888;">Canberra College of Higher Education</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h4>Email</h4>
+                        <p>dipesh.email@student.canberra.edu.au</p>
+                        <p style="font-size: 0.9rem; color: #888;">Response within 24 hours</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <h4>Phone</h4>
+                        <p>04XX XXX XXX</p>
+                        <p style="font-size: 0.9rem; color: #888;">Available Mon-Fri, 9AM-6PM AEST</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <h4>Availability</h4>
+                        <p>Open for internships & projects</p>
+                        <p style="font-size: 0.9rem; color: #888;">Part-time & remote friendly</p>
+                    </div>
+                </div>
+
+                <div style="margin-top: 2rem;">
+                    <h4 style="margin-bottom: 1rem; color: var(--charcoal);">Follow Me</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Form with JavaScript Validation -->
+            <div class="contact-form">
+                <h3 style="margin-bottom: 1.5rem; color: var(--charcoal);">Send a Message</h3>
+
+                <!-- Success Message -->
+                <div id="formSuccess" class="success-message"></div>
+
+                <form id="contactForm" novalidate>
+                    <div class="form-group">
+                        <label for="name">Full Name <span style="color: var(--coral);">*</span></label>
+                        <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                        <div id="nameError" class="error-message"></div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address <span style="color: var(--coral);">*</span></label>
+                        <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+                        <div id="emailError" class="error-message"></div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject <span style="color: var(--coral);">*</span></label>
+                        <input type="text" id="subject" name="subject" placeholder="What is this regarding?" required>
+                        <div id="subjectError" class="error-message"></div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message <span style="color: var(--coral);">*</span></label>
+                        <textarea id="message" name="message" rows="5" placeholder="Write your message here... (minimum 10 characters)" required></textarea>
+                        <div id="messageError" class="error-message"></div>
+                    </div>
+
+                    <button type="submit" class="btn" style="width: 100%; padding: 15px; font-size: 1.1rem;">
+                        <i class="fas fa-paper-plane"></i> Send Message
+                    </button>
+
+                    <p style="text-align: center; margin-top: 1rem; font-size: 0.9rem; color: #888;">
+                        <i class="fas fa-shield-alt"></i> Your information is secure and will never be shared.
+                    </p>
+                </form>
+            </div>
+        </div>
+
+        <!-- Map -->
+        <div class="map-container" style="margin-top: 4rem;">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d424146.1026650168!2d150.65178915!3d-33.8473567!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6b129838f39a743f%3A0x3017d681632a850!2sSydney%20NSW!5e0!3m2!1sen!2sau!4v1699999999999!5m2!1sen!2sau" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Map showing Sydney, Australia location">
+            </iframe>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <p><i class="fas fa-envelope"></i> dipesh.email@student.canberra.edu.au</p>
+                <p><i class="fas fa-phone"></i> 04XX XXX XXX</p>
+                <p><i class="fas fa-map-marker-alt"></i> Sydney, NSW, Australia</p>
+            </div>
+            <div class="footer-section">
+                <h3>Follow Me</h3>
+                <div class="social-links">
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="currentYear"></span> [Dipesh ]. All rights reserved. | Built for ICT114 - Web Development</p>
+        </div>
+    </footer>
+
+    <a href="#" class="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></a>
+    <script src="js/main.js"></script>
+</body>
+</html>
